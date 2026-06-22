@@ -1,0 +1,383 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --copt: #334819;
+    --copb: #D0DE85;
+    --cos: #768B30;
+    --cob: #000 ;
+    --cow: #fff ;
+    --cog: #929292 ;
+    --cof: #E1E6C7;
+    --cobot: #BAC970;
+    --cobut: #3D802F;
+}
+html{
+    font-size: 16px;
+}
+body{
+    display: grid;
+    grid-template-rows: 46rem auto 17rem;
+    min-height: 100dvh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*header*/
+.he{
+    background-image: url(../img/head.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.top{
+    background-color: #154e79e1;
+    height: 10rem;
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+     width: 24rem;
+     height: 20rem;
+     transition: 0.3s;
+}
+.na{
+    display: flex;
+    align-items: center;
+}
+.inf{
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    list-style: none;
+}
+.inf li a{
+    text-decoration: none;
+    color: var(--cow);
+    font-size: 2rem;
+    transition: 0.3s;
+}
+.inf li a:hover{
+    text-decoration: underline #768B30 2px;
+    filter: brightness(0.4);
+}
+.logo:hover{
+    filter: brightness(0.4);
+}
+.vaop{
+    margin-top: 15rem;
+    margin-left: 5rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+.vaop h1{
+    color: var(--cow);
+}
+.but{
+    padding: 1rem;
+    background-color: var(--cobut);
+    color: var(--cow);
+    text-decoration: none;
+    border-radius: 1rem;
+    transition: 0.3s;
+    max-width: 20%;
+    text-align: center;
+}
+.but:hover{
+    background-color: var(--cow);
+    color: var(--cob);
+}
+
+/*main*/
+.ma{
+    background-image: linear-gradient(to bottom, #334819, #768B30, #D0DE85);
+}
+
+/*parte do murillo*/
+.tudo{
+    display: flex;
+    flex-direction: column;
+    margin: 2rem;
+}
+.texto{
+    display: flex;
+    gap: 10rem;
+    justify-content: center;
+}
+.texto p{
+    width: 300px;
+    font-size: 25px;
+    margin: 0.14rem;
+ box-shadow: 10px 0px 15px rgba(0,0,0,0.5);
+ border-radius: 19px;
+ font-size: 26px;
+ padding: 15px;
+}
+.texto img{
+    width: 600px;
+    margin: 4rem;
+    height: 400px;
+}
+.ma h1 {
+    text-align: center;
+}
+.botom {
+    margin-left: 60%;
+        position: relative;
+    bottom: 50px;
+}
+
+/*parte do matheus*/
+.apoie{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+.cards{
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.card{
+    width: 300px;  
+    border-radius: 20px;
+    padding: none;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.card img{
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.card p{
+    font-size: 20px;
+    text-align: left;
+    padding-left: 10px;
+}
+.texto-lateral{
+    width: 420px;
+    font-size: 26px;
+    width: 300px;  
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ap{
+    text-align: center;
+}
+.conteiner-cards{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+}
+.buta{
+    text-align: left;
+    padding: 1rem;
+    background-color: var(--cobut);
+    color: var(--cow);
+    text-decoration: none;
+    border-radius: 1rem;
+    transition: 0.3s;
+    margin: auto;
+}
+.buta:hover{
+    background-color: var(--cow);
+    color: var(--cob);
+}
+
+/*parte vinicius*/
+.explorando{
+      margin-top:90px;
+      text-align:center;
+    }
+
+    .explorando h2{
+      font-size:42px;
+      margin-bottom:50px;
+    }
+
+    .menu-circular{
+      display:flex;
+      justify-content:center;
+      gap:50px;
+      flex-wrap:wrap;
+    }
+
+    .item{
+      text-decoration:none;
+      color:#111;
+      transition:0.3s;
+    }
+
+    .item:hover{
+      transform:scale(1.05);
+    }
+
+    .circulo{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      overflow:hidden;
+      margin:0 auto 15px;
+      background:white;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .circulo img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .item span{
+      display:block;
+      font-size:28px;
+      font-weight:bold;
+      width:140px;
+      margin:auto;
+    }
+
+/*parte do rafael e tambem tudo não especificado*/
+.no{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+.cads{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    max-width: 60%;
+}
+.card p{
+    max-width: 15rem;
+    padding: 5px;   
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    gap: 15px;
+}
+
+
+
+
+
+/* footer*/
+.pe{
+    background-color: var(--cof);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.h{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.h hr{
+    width: 90%;
+    border: 0.1px solid var(--cob);
+}
+.rede{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 14rem;
+}
+.social{
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+.social li a{
+    font-size: 2rem;
+    transition: 0.3s;
+}
+.social li a:hover{
+    text-decoration: underline #768B30 2px;
+    background-color: var(--cog);
+    border-radius: 100rem;
+}
+.bottom{
+    background-color: var(--cobot);
+    height: 30%;
+    align-items: center;
+    display: flex;
+}
+.bottom p{
+    margin-left: 1rem;
+}
+.bottom a{
+    display: none;
+}
+
+/*1/2*/
+@media (max-width: 840px){
+    .inf li a img{
+    display: none;
+}.texto img{
+    display: none;
+}.botom{
+    margin-left: 39%;
+    margin-top: 5rem;
+}}
+/*1/3*/
+@media (max-width: 730px){
+    .inf li a img{
+    display: none;
+}.not{
+    display: none;
+}.he img{
+    width: 17rem;
+    height: 15rem;
+}
+}
+
+/*phone*/
+@media (max-width: 642px){
+    .top{
+    justify-content: center;
+}
+    .inf{
+    display: none;
+}
+.but{
+    max-width: 70%;
+}.texto-lateral{
+    display: none;
+}.cards{
+    justify-content: center;
+}
+.bottom{
+    justify-content: space-around;
+    background-color: var(--cobot);
+}
+.bottom a{
+    display: contents;
+    text-decoration: none;
+    color: var(--cob);
+    transition: 0.3s;;
+}
+.bottom a:hover{
+    color: var(--cog);
+}}

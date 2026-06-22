@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --copt: #334819;
+    --copb: #D0DE85;
+    --cos: #768B30;
+    --cob: #000 ;
+    --cow: #fff ;
+    --cog: #929292 ;
+    --cof: #E1E6C7;
+    --cobot: #BAC970;
+    --cobut: #3D802F;
+}
+html{
+    font-size: 16px;
+}
+body{
+    display: grid;
+    grid-template-rows: 15rem auto 17rem;
+    min-height: 100dvh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/**header**/
+.he{
+    background-color: #154e79e1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.he img{
+    width: 24rem;
+    height: 20rem;
+    margin-top: 7rem;
+}
+.he a{
+    text-decoration: none;
+    color: var(--cow);
+    font-size: 2rem;
+    transition: 0.3s;
+    padding: 5rem;
+}
+.he a:hover{
+    text-decoration: underline #768B30 2px;
+    filter: brightness(0.4);
+}
+
+/**maim**/
+.ma{
+    background-image: linear-gradient(to bottom, #334819, #768B30, #D0DE85);
+    display: flex;
+    justify-content: center;
+}
+.sc{
+    display: flex;
+    align-items: center;
+    text-align: justify;
+    flex-direction: column;
+    max-width: 40%;
+    margin: 2rem;
+}
+
+/* footer*/
+.pe{
+    background-color: var(--cof);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.h{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.h hr{
+    width: 90%;
+    border: 0.1px solid black;
+}
+.rede{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 10rem;
+}
+.social{
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+.social li a{
+    font-size: 2rem;
+    transition: 0.3s;
+}
+.social li a:hover{
+    text-decoration: underline #768B30 2px;
+    background-color: var(--cog);
+    border-radius: 100rem;
+}
+.bottom{
+    background-color: var(--cobot);
+    height: 30%;
+    align-items: center;
+    display: flex;
+}
+.bottom p{
+    margin-left: 1rem;
+}
+.bottom a{
+    display: none;
+}
+
+/*phone*/
+@media (max-width: 870px){
+    .he{
+    display: flex;
+    justify-content: center;
+}.vol{
+    display: none;
+}.sc{
+    max-width: 80%;
+}.he img{
+    width: 13rem;
+    height: 11rem;
+}.sc img{
+    width: 19rem;
+}.bottom{
+    justify-content: space-around;
+    background-color: var(--cobot);
+}
+.bottom a{
+    display: contents;
+    text-decoration: none;
+    color: var(--cob);
+    transition: 0.3s;;
+}
+.bottom a:hover{
+    color: var(--cog);
+}}
